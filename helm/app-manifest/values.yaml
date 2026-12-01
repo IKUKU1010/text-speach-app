@@ -1,7 +1,7 @@
 app:
   name: text2speech-app
   replicas: 2
-  containerPort: 8000
+  containerPort: 8020
 
 image:
   repository: ikuku1010/text2speech-app
@@ -12,7 +12,7 @@ service:
   name: tts-service
   type: NodePort
   port: 80
-  targetPort: 8000
+  targetPort: 8020
   
 
 ingress:
